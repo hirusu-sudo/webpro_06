@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>じゃんけん2</title>
+    <link rel="stylesheet" href="/public/janken2.css">
+</head>
+<body>
+    <main>
+        <p class="eyebrow">Webプログラミング 第7回</p>
+        <h1>じゃんけん2</h1>
+        <p>出す手を1つ選んで、コンピュータと対戦しよう。</p>
+        <form action="/janken2" method="get">
+            <fieldset>
+                <legend>何を出す？</legend>
+                <div class="hands">
+                    <label for="hand-rock"><input type="radio" name="hand" id="hand-rock" value="グー" required> グー</label>
+                    <label for="hand-scissors"><input type="radio" name="hand" id="hand-scissors" value="チョキ" required> チョキ</label>
+                    <label for="hand-paper"><input type="radio" name="hand" id="hand-paper" value="パー" required> パー</label>
+                </div>
+            </fieldset>
+            <input type="hidden" name="win" value="0">
+            <input type="hidden" name="total" value="0">
+            <button type="submit">じゃんけん ポン</button>
+        </form>
+        <p class="note">勝った回数と、あいこを含む対戦数を数えます。</p>
+        <a href="/public/janken.html">元のじゃんけんを開く</a>
+    </main>
+</body>
+</html>
